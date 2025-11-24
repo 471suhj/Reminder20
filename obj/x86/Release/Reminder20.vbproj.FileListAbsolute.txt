@@ -1,0 +1,17 @@
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\bin\Release\Reminder20.exe
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\bin\Release\Reminder20.pdb
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\bin\Release\Reminder20.xml
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\obj\x86\Release\Reminder20.frmAbout.resources
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\obj\x86\Release\Reminder20.frmExport.resources
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\obj\x86\Release\Reminder20.frmHelp.resources
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\obj\x86\Release\Reminder20.frmMain.resources
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\obj\x86\Release\Reminder20.frmNotify1.resources
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\obj\x86\Release\Reminder20.frmNotify2.resources
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\obj\x86\Release\Reminder20.frmRng.resources
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\obj\x86\Release\Reminder20.FrmSet.resources
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\obj\x86\Release\Reminder20.Resources.resources
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\obj\x86\Release\Reminder20.Opt.resources
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\obj\x86\Release\Reminder20.vbproj.GenerateResource.Cache
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\obj\x86\Release\Reminder20.exe
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\obj\x86\Release\Reminder20.xml
+D:\사용폴더\개발도구\VBNet\암기용 알리미\R20VS10\obj\x86\Release\Reminder20.pdb
