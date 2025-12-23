@@ -167,7 +167,7 @@ Partial Class frmNotify1
         Me.Name = "frmNotify1"
         Me.ShowIcon = False
         Me.StartPosition = System.Windows.Forms.FormStartPosition.Manual
-        Me.Text = "구사 반복 알림"
+        Me.Text = "ComphyCat Reminder"
         Me.TopMost = True
         Me.Panel3.ResumeLayout(False)
         Me.Panel3.PerformLayout()

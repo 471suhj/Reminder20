@@ -84,7 +84,6 @@ Partial Class frmMain
         Me.mnSet = New System.Windows.Forms.ToolStripMenuItem()
         Me.Panel2 = New System.Windows.Forms.Panel()
         Me.tAsv = New System.Windows.Forms.Timer(Me.components)
-        Me.tOpen = New System.Windows.Forms.Timer(Me.components)
         Me.tDrop = New System.Windows.Forms.Timer(Me.components)
         Me.tRangeMove = New System.Windows.Forms.Timer(Me.components)
         Me.tItemsMove = New System.Windows.Forms.Timer(Me.components)
@@ -109,39 +108,39 @@ Partial Class frmMain
         Me.PopMenu.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.MnCopy, Me.MnPut, Me.MnCut, Me.sep1, Me.mnUndo})
         Me.PopMenu.Name = "PopMenu"
         Me.PopMenu.RenderMode = System.Windows.Forms.ToolStripRenderMode.System
-        Me.PopMenu.Size = New System.Drawing.Size(194, 106)
+        Me.PopMenu.Size = New System.Drawing.Size(188, 106)
         '
         'MnCopy
         '
         Me.MnCopy.Name = "MnCopy"
         Me.MnCopy.ShortcutKeys = CType((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.C), System.Windows.Forms.Keys)
-        Me.MnCopy.Size = New System.Drawing.Size(193, 24)
+        Me.MnCopy.Size = New System.Drawing.Size(187, 24)
         Me.MnCopy.Text = "복사하기"
         '
         'MnPut
         '
         Me.MnPut.Name = "MnPut"
         Me.MnPut.ShortcutKeys = CType((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.V), System.Windows.Forms.Keys)
-        Me.MnPut.Size = New System.Drawing.Size(193, 24)
+        Me.MnPut.Size = New System.Drawing.Size(187, 24)
         Me.MnPut.Text = "붙여넣기"
         '
         'MnCut
         '
         Me.MnCut.Name = "MnCut"
         Me.MnCut.ShortcutKeys = CType((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.X), System.Windows.Forms.Keys)
-        Me.MnCut.Size = New System.Drawing.Size(193, 24)
+        Me.MnCut.Size = New System.Drawing.Size(187, 24)
         Me.MnCut.Text = "잘라내기"
         '
         'sep1
         '
         Me.sep1.Name = "sep1"
-        Me.sep1.Size = New System.Drawing.Size(190, 6)
+        Me.sep1.Size = New System.Drawing.Size(184, 6)
         '
         'mnUndo
         '
         Me.mnUndo.Name = "mnUndo"
         Me.mnUndo.ShortcutKeys = CType((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.Z), System.Windows.Forms.Keys)
-        Me.mnUndo.Size = New System.Drawing.Size(193, 24)
+        Me.mnUndo.Size = New System.Drawing.Size(187, 24)
         Me.mnUndo.Text = "실행 취소"
         '
         'tShow
@@ -661,10 +660,6 @@ Partial Class frmMain
         '
         Me.tAsv.Interval = 1000
         '
-        'tOpen
-        '
-        Me.tOpen.Interval = 1
-        '
         'tDrop
         '
         Me.tDrop.Interval = 1
@@ -689,7 +684,7 @@ Partial Class frmMain
         Me.Margin = New System.Windows.Forms.Padding(2, 4, 2, 4)
         Me.Name = "frmMain"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
-        Me.Text = "구사 반복 알림"
+        Me.Text = "ComphyCat Reminder"
         Me.PopMenu.ResumeLayout(False)
         Me.Panel1.ResumeLayout(False)
         Me.Panel1.PerformLayout()
@@ -754,7 +749,6 @@ Partial Class frmMain
     Friend WithEvents Sep4 As System.Windows.Forms.ToolStripSeparator
     Friend WithEvents mnSet As System.Windows.Forms.ToolStripMenuItem
     Friend WithEvents Panel2 As System.Windows.Forms.Panel
-    Friend WithEvents tOpen As System.Windows.Forms.Timer
     Friend WithEvents tDrop As System.Windows.Forms.Timer
     Friend WithEvents mnExport As System.Windows.Forms.ToolStripMenuItem
     Friend WithEvents trySound As ToolStripStatusLabel

@@ -124,7 +124,7 @@ Partial Class FrmSet
         '
         Me.txtSoundLoc.BackColor = System.Drawing.SystemColors.Control
         Me.txtSoundLoc.BorderStyle = System.Windows.Forms.BorderStyle.None
-        Me.txtSoundLoc.Location = New System.Drawing.Point(0, 60)
+        Me.txtSoundLoc.Location = New System.Drawing.Point(4, 60)
         Me.txtSoundLoc.Name = "txtSoundLoc"
         Me.txtSoundLoc.ReadOnly = True
         Me.txtSoundLoc.Size = New System.Drawing.Size(356, 13)
@@ -132,7 +132,7 @@ Partial Class FrmSet
         '
         'cmdSoundLoc
         '
-        Me.cmdSoundLoc.Image = Global.Reminder20.My.Resources.Resources.EXPLORER.ToBitmap
+        Me.cmdSoundLoc.Image = Global.Reminder20.My.Resources.Resources.OPEN1
         Me.cmdSoundLoc.Location = New System.Drawing.Point(388, 52)
         Me.cmdSoundLoc.Margin = New System.Windows.Forms.Padding(4)
         Me.cmdSoundLoc.Name = "cmdSoundLoc"
@@ -202,7 +202,7 @@ Partial Class FrmSet
         '
         'cmdAsvView
         '
-        Me.cmdAsvView.Image = Global.Reminder20.My.Resources.Resources.OPENFOLD.ToBitmap
+        Me.cmdAsvView.Image = Global.Reminder20.My.Resources.Resources.OPEN2
         Me.cmdAsvView.Location = New System.Drawing.Point(360, 68)
         Me.cmdAsvView.Margin = New System.Windows.Forms.Padding(4)
         Me.cmdAsvView.Name = "cmdAsvView"

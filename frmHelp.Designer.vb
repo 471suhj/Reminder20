@@ -78,7 +78,7 @@ Partial Class frmHelp
         Me.MinimizeBox = False
         Me.Name = "frmHelp"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
-        Me.Text = "구사 반복 알림 도움말"
+        Me.Text = "도움말"
         Me.ResumeLayout(False)
 
     End Sub

@@ -26,11 +26,9 @@ Partial Class frmAbout
         Me.lblPName = New System.Windows.Forms.Label()
         Me.Label4 = New System.Windows.Forms.Label()
         Me.Label5 = New System.Windows.Forms.Label()
-        Me.lblWarning = New System.Windows.Forms.Label()
         Me.Command1 = New System.Windows.Forms.Button()
         Me.PictureBox1 = New System.Windows.Forms.PictureBox()
         Me.lblVersion = New System.Windows.Forms.Label()
-        Me.lblTargetDotNet = New System.Windows.Forms.Label()
         Me.lblCopyright = New System.Windows.Forms.Label()
         CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
@@ -41,7 +39,7 @@ Partial Class frmAbout
         Me.lblPName.Location = New System.Drawing.Point(140, 16)
         Me.lblPName.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.lblPName.Name = "lblPName"
-        Me.lblPName.Size = New System.Drawing.Size(17, 11)
+        Me.lblPName.Size = New System.Drawing.Size(31, 22)
         Me.lblPName.TabIndex = 0
         Me.lblPName.Text = "   "
         '
@@ -60,21 +58,13 @@ Partial Class frmAbout
         Me.Label5.Location = New System.Drawing.Point(4, 160)
         Me.Label5.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(400, 1)
+        Me.Label5.Size = New System.Drawing.Size(450, 1)
         Me.Label5.TabIndex = 4
-        '
-        'lblWarning
-        '
-        Me.lblWarning.Location = New System.Drawing.Point(8, 172)
-        Me.lblWarning.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.lblWarning.Name = "lblWarning"
-        Me.lblWarning.Size = New System.Drawing.Size(280, 36)
-        Me.lblWarning.TabIndex = 5
         '
         'Command1
         '
         Me.Command1.BackColor = System.Drawing.SystemColors.Control
-        Me.Command1.Location = New System.Drawing.Point(296, 172)
+        Me.Command1.Location = New System.Drawing.Point(340, 172)
         Me.Command1.Margin = New System.Windows.Forms.Padding(4, 3, 4, 3)
         Me.Command1.Name = "Command1"
         Me.Command1.Size = New System.Drawing.Size(108, 28)
@@ -87,7 +77,7 @@ Partial Class frmAbout
         Me.PictureBox1.BackColor = System.Drawing.SystemColors.Control
         Me.PictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom
         Me.PictureBox1.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D
-        Me.PictureBox1.Image = Global.Reminder20.My.Resources.Resources.aam31
+        Me.PictureBox1.Image = Global.Reminder20.My.Resources.Resources.aam4
         Me.PictureBox1.Location = New System.Drawing.Point(19, 20)
         Me.PictureBox1.Margin = New System.Windows.Forms.Padding(4, 3, 4, 3)
         Me.PictureBox1.Name = "PictureBox1"
@@ -102,19 +92,9 @@ Partial Class frmAbout
         Me.lblVersion.Location = New System.Drawing.Point(140, 36)
         Me.lblVersion.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.lblVersion.Name = "lblVersion"
-        Me.lblVersion.Size = New System.Drawing.Size(13, 11)
+        Me.lblVersion.Size = New System.Drawing.Size(24, 22)
         Me.lblVersion.TabIndex = 9
         Me.lblVersion.Text = "  "
-        '
-        'lblTargetDotNet
-        '
-        Me.lblTargetDotNet.AutoSize = True
-        Me.lblTargetDotNet.Location = New System.Drawing.Point(140, 56)
-        Me.lblTargetDotNet.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.lblTargetDotNet.Name = "lblTargetDotNet"
-        Me.lblTargetDotNet.Size = New System.Drawing.Size(13, 11)
-        Me.lblTargetDotNet.TabIndex = 10
-        Me.lblTargetDotNet.Text = "  "
         '
         'lblCopyright
         '
@@ -122,21 +102,19 @@ Partial Class frmAbout
         Me.lblCopyright.Location = New System.Drawing.Point(140, 76)
         Me.lblCopyright.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.lblCopyright.Name = "lblCopyright"
-        Me.lblCopyright.Size = New System.Drawing.Size(112, 22)
+        Me.lblCopyright.Size = New System.Drawing.Size(256, 44)
         Me.lblCopyright.TabIndex = 11
-        Me.lblCopyright.Text = "Copyright 서정욱." & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "All rights reserved."
+        Me.lblCopyright.Text = "Copyright (c) 2025 서정욱." & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "All rights reserved."
         '
         'frmAbout
         '
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None
         Me.BackColor = System.Drawing.SystemColors.Control
-        Me.ClientSize = New System.Drawing.Size(411, 211)
+        Me.ClientSize = New System.Drawing.Size(459, 211)
         Me.Controls.Add(Me.lblCopyright)
-        Me.Controls.Add(Me.lblTargetDotNet)
         Me.Controls.Add(Me.lblVersion)
         Me.Controls.Add(Me.PictureBox1)
         Me.Controls.Add(Me.Command1)
-        Me.Controls.Add(Me.lblWarning)
         Me.Controls.Add(Me.Label5)
         Me.Controls.Add(Me.Label4)
         Me.Controls.Add(Me.lblPName)
@@ -160,10 +138,8 @@ Partial Class frmAbout
     Friend WithEvents lblPName As Label
     Friend WithEvents Label4 As Label
     Friend WithEvents Label5 As Label
-    Friend WithEvents lblWarning As Label
     Friend WithEvents Command1 As Button
     Friend WithEvents PictureBox1 As PictureBox
     Friend WithEvents lblVersion As System.Windows.Forms.Label
-    Friend WithEvents lblTargetDotNet As System.Windows.Forms.Label
     Friend WithEvents lblCopyright As System.Windows.Forms.Label
 End Class

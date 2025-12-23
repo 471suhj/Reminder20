@@ -44,7 +44,7 @@ Partial Class frmNotify2
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(82, 11)
         Me.Label1.TabIndex = 0
-        Me.Label1.Text = "|구사 반복 알림"
+        Me.Label1.Text = "|ComphyCat Reminder"
         '
         'Panel1
         '
