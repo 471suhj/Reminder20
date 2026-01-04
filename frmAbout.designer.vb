@@ -39,7 +39,7 @@ Partial Class frmAbout
         Me.lblPName.Location = New System.Drawing.Point(140, 16)
         Me.lblPName.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.lblPName.Name = "lblPName"
-        Me.lblPName.Size = New System.Drawing.Size(31, 22)
+        Me.lblPName.Size = New System.Drawing.Size(17, 11)
         Me.lblPName.TabIndex = 0
         Me.lblPName.Text = "   "
         '
@@ -92,7 +92,7 @@ Partial Class frmAbout
         Me.lblVersion.Location = New System.Drawing.Point(140, 36)
         Me.lblVersion.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.lblVersion.Name = "lblVersion"
-        Me.lblVersion.Size = New System.Drawing.Size(24, 22)
+        Me.lblVersion.Size = New System.Drawing.Size(13, 11)
         Me.lblVersion.TabIndex = 9
         Me.lblVersion.Text = "  "
         '
@@ -102,9 +102,9 @@ Partial Class frmAbout
         Me.lblCopyright.Location = New System.Drawing.Point(140, 76)
         Me.lblCopyright.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.lblCopyright.Name = "lblCopyright"
-        Me.lblCopyright.Size = New System.Drawing.Size(256, 44)
+        Me.lblCopyright.Size = New System.Drawing.Size(146, 22)
         Me.lblCopyright.TabIndex = 11
-        Me.lblCopyright.Text = "Copyright (c) 2025 서정욱." & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "All rights reserved."
+        Me.lblCopyright.Text = "Copyright (c) 2026 서정욱." & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "All rights reserved."
         '
         'frmAbout
         '

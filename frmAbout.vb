@@ -7,6 +7,6 @@
         Me.Font = New Font(frmMain.Font.Name, System.Drawing.SystemFonts.CaptionFont.Size)
         lblPName.Text = My.Application.Info.Title
         lblVersion.Text = My.Application.Info.Version.Major & "." & My.Application.Info.Version.Minor & "." & My.Application.Info.Version.Build & "." & My.Application.Info.Version.Revision
-        lblVersion.Text &= $"{vbCrLf}(12/23/2025, Online 웹 배포 대응 업데이트)"
+        lblVersion.Text &= $"{vbCrLf}(1/4/2026, Online 웹 배포 대응 업데이트)"
     End Sub
 End Class
