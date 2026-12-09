@@ -4,6 +4,12 @@
     
 - 개발자: 서정욱
 
+- 프로젝트 종류: Windows 데스크톱 응용 프로그램
+
+- 언어 및 프레임워크: Visual Basic .NET, .NET Framework 4.8, Windows Forms
+
+- 개발 환경: Visual Studio 2022
+
 - Visual Basic .NET으로 작성한 Windows 데스크톱 앱으로, 기억하고 싶은 단어 등을 입력하면 일정한 주기로 알려 주는 프로그램입니다. 사용자의 편의성에 초점을 맞추었습니다.
         
     - 저장 등 파일 탐색기가 표시되는 기능은 기능별로 마지막에 방문한 경로를 저장합니다.
